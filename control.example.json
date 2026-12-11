@@ -1,0 +1,10 @@
+{
+  "blocked_rooms": [],
+  "blocked_floors": [],
+  "unblock_rooms": [],
+  "unblock_floors": [],
+  "evacuate_blocked": false,
+  "cleaners": null,
+  "clean_first": [],
+  "pause": false
+}

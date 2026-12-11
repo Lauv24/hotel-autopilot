@@ -1,0 +1,7 @@
+.env
+logs/
+state.json
+state.json.tmp
+NOTICE.txt
+control.json
+__pycache__/
